@@ -1,0 +1,7 @@
+[
+  {"product": {"id": "B-01", "title": "Veg Momos", "cost_paise": 9000, "available": true}},
+  {"product": {"id": "B-02", "title": "Chicken Momos", "cost_paise": 12050, "available": false}},
+  {"product": {"id": "B-03", "title": "Thukpa", "available": true}},
+  {"product": {"id": "B-04", "title": "Iced Tea", "cost_paise": "free", "available": true}},
+  {"product": {"id": "B-05", "title": "Soup", "cost_paise": -500, "available": true}}
+]

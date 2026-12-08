@@ -1,0 +1,7 @@
+id,item,price,in_stock
+A-01,Paneer Roll,120,true
+A-02,Veg Momos,90,true
+A-03,Masala Dosa,,true
+A-04,Cold Coffee,abc,true
+A-05,Samosa,20,false
+,Missing ID Dish,50,true
