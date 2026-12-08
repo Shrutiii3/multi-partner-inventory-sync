@@ -1,4 +1,4 @@
-# Multi-Partner Catalog Ingestion Service
+# Multi-Partner Inventory Sync Service
 
 A modular Python and PostgreSQL ingestion pipeline that normalizes heterogeneous merchant catalog feeds (CSV, nested JSON, and REST API) into a unified database schema with idempotent upserts, API retry handling, and data-quality rejection auditing.
 
@@ -16,7 +16,7 @@ A modular Python and PostgreSQL ingestion pipeline that normalizes heterogeneous
 ## Project Structure
 
 ```text
-catalog_ingestion_service/
+multi-partner-inventory-sync/
 ├── adapters/
 │   ├── shop_a.py          # CSV adapter
 │   ├── shop_b.py          # Nested JSON adapter (paise to INR)
